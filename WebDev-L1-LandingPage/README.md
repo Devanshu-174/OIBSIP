@@ -12,7 +12,7 @@ Introduce Northstar Studio, a fictional web design and development studio. Visit
 - Sticky navigation to Home, Features, About, and Contact.
 - Hero with two working section links and an original local SVG illustration.
 - Three service cards and an introduction explaining the studio concept.
-- Contact button that opens an email to Devanshu Kumawat. The footer reserves space for GitHub and LinkedIn links.
+- Contact button that opens an email to Devanshu Kumawat and a footer link to the project on GitHub.
 - Flexible layouts for mobile, tablet, and desktop, keyboard focus styles, a skip link, and reduced-motion support.
 
 ## Technology stack

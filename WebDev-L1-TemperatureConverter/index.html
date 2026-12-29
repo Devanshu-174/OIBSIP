@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fa">
+  <meta name="description" content="Convert temperatures between Celsius, Fahrenheit, and Kelvin with a simple, accessible temperature converter.">
+  <title>Degree | Temperature Converter</title>
+  <link rel="icon" href="assets/degree.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to converter</a>
+  <header class="site-header container"><a class="brand" href="#main"><img src="assets/degree.svg" alt="" width="36" height="36">degree<span>THE TEMPERATURE TOOL</span></a><a class="header-link" href="#formulas">How it works</a></header>
+  <main id="main" class="container">
+    <section class="page-intro">
+      <p class="eyebrow">THREE SCALES. ONE SIMPLE TOOL.</p>
+      <h1>A change of <em>degree.</em></h1>
+      <p>From everyday weather to scientific calculations.<br> Convert Celsius, Fahrenheit, and Kelvin in a moment.</p>
+    </section>
+    <section class="converter" aria-labelledby="converter-heading">
+      <div class="input-panel">
+        <div class="panel-heading"><span class="small-icon" aria-hidden="true">°</span><div><h2 id="converter-heading">Your temperature</h2><p>Enter a value and choose its unit.</p></div></div>
+        <noscript><p class="error">Enable JavaScript to use the temperature converter.</p></noscript>
+        <form id="converter-form" novalidate>
+          <label for="temperature">Temperature value</label>
+          <input id="temperature" name="temperature" type="number" step="any" inputmode="decimal" placeholder="e.g. 25" aria-describedby="input-hint error-message" autocomplete="off" required>
+          <p id="input-hint" class="field-hint">Positive, negative, and decimal values accepted.</p>
+          <label for="source-unit">Convert from</label>
+          <select id="source-unit" name="source-unit"><option value="celsius">Celsius (°C)</option><option value="fahrenheit">Fahrenheit (°F)</option><option value="kelvin">Kelvin (K)</option></select>
+          <p class="error" id="error-message" role="alert" hidden></p>
+          <div class="form-actions"><button class="convert-button" type="submit">Convert temperature</button><button class="reset-button" type="reset">Reset</button></div>
+        </form>
+        <div class="quick-examples"><p>TRY A REFERENCE POINT</p><div><button type="button" data-example="0">Freezing water</button><button type="button" data-example="100">Boiling water</button></div><span>At standard atmospheric pressure.</span></div>
+      </div>
+      <div class="result-panel" aria-labelledby="results-heading">
+        <div class="result-heading"><h2 id="results-heading">The equivalents</h2><span>TWO DECIMAL PLACES</span></div>
+        <p class="result-summary" id="result-summary" role="status" aria-live="polite">Your converted temperatures will appear here.</p>
+        <div class="result-card celsius-card"><div class="unit-icon" aria-hidden="true">°C</div><div class="result-name"><h3>Celsius</h3><span>CELSIUS SCALE</span></div><div class="result-reading"><output id="celsius-result" aria-label="Celsius result">—</output><span>°C</span></div></div>
+        <div class="result-card fahrenheit-card"><div class="unit-icon" aria-hidden="true">°F</div><div class="result-name"><h3>Fahrenheit</h3><span>FAHRENHEIT SCALE</span></div><div class="result-reading"><output id="fahrenheit-result" aria-label="Fahrenheit result">—</output><span>°F</span></div></div>
+        <div class="result-card kelvin-card"><div class="unit-icon" aria-hidden="true">K</div><div class="result-name"><h3>Kelvin</h3><span>ABSOLUTE SCALE</span></div><div class="result-reading"><output id="kelvin-result" aria-label="Kelvin result">—</output><span>K</span></div></div>
+        <p class="result-note">One temperature, three ways to express it.</p>
+      </div>
+    </section>
+    <section class="reference-section" id="formulas" aria-labelledby="formula-heading"><div class="reference-intro"><p class="eyebrow">A LITTLE SCIENCE</p><h2 id="formula-heading">Behind the numbers.</h2><p>The converter uses Celsius as its common scale before calculating the equivalents.</p></div><div class="reference-details"><details><summary>See the conversion formulas</summary><dl class="formulas"><div><dt>Celsius to Fahrenheit</dt><dd>°F = (°C × 9/5) + 32</dd></div><div><dt>Fahrenheit to Celsius</dt><dd>°C = (°F − 32) × 5/9</dd></div><div><dt>Celsius to Kelvin</dt><dd>K = °C + 273.15</dd></div><div><dt>Kelvin to Celsius</dt><dd>°C = K − 273.15</dd></div></dl></details><div class="absolute-zero"><strong>There’s a lower limit.</strong><p>Absolute zero is −273.15°C, −459.67°F, or 0 K. Values below it cannot be converted.</p></div></div></section>
+  </main>
+  <footer class="site-footer container"><p>Built by <strong>Devanshu Kumawat</strong></p><span>OIBSIP · LEVEL 1 · TASK 3</span></footer>
+</body>
+</html>

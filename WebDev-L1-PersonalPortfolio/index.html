@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="Devanshu Kumawat — Computer Engineering Student and Full-Stack Developer. Explore my skills, WanderLust, and MandiWatch 2.0.">
+  <title>Devanshu Kumawat | Developer Portfolio</title>
+  <link rel="icon" href="assets/icons/monogram.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container navigation" aria-label="Main navigation">
+      <a class="wordmark" href="#home" aria-label="Devanshu Kumawat, home">dk<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu <span aria-hidden="true">☰</span></button>
+      <div class="nav-links" id="nav-links"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a class="nav-contact" href="#contact">Let’s connect</a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">COMPUTER ENGINEERING STUDENT</p>
+        <h1>Devanshu<br><span>Kumawat.</span></h1>
+        <p class="hero-role">Full-Stack Developer</p>
+        <p class="hero-intro">I build web applications from the interface to the database. My projects help people find accommodation and compare agricultural market prices.</p>
+        <div class="actions"><a class="button button-dark" href="#projects">View projects</a><a class="button button-outline" href="#contact">Contact me</a></div>
+        <div class="hero-tags" aria-label="Development focus"><span>Frontend</span><span>Backend</span><span>Problem solving</span></div>
+      </div>
+      <figure class="portrait"><img src="assets/images/avatar.svg" alt="Devanshu Kumawat’s DK monogram" width="480" height="530"></figure>
+    </section>
+    <section class="about-section section" id="about"><div class="container about-grid">
+      <div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curiosity meets<br><em>code.</em></h2></div>
+      <div class="about-copy">
+        <p class="lead">I’m a Computer Engineering student interested in software engineering and backend development.</p>
+        <p>I like following a feature from a button on the page through an API to the data behind it. I also practise problem-solving in C++, Java, and Python.</p>
+        <div class="education">
+          <div class="education-icon" aria-hidden="true">⌘</div>
+          <div><p class="eyebrow">EDUCATION</p><h3>Computer Engineering</h3><p>Currently studying</p></div>
+        </div>
+      </div>
+    </div></section>
+    <section class="section container" id="skills">
+      <div class="section-heading"><div><p class="eyebrow">MY TECHNICAL TOOLKIT</p><h2>From ideas<br>to <em>implementation.</em></h2></div><p>Languages, frameworks, and tools I work with across the development process.</p></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span class="skill-symbol" aria-hidden="true">{ }</span><h3>Programming</h3><p>A foundation for logic, algorithms, and problem-solving.</p><ul class="tags"><li>C++</li><li>Java</li><li>Python</li></ul></article>
+        <article class="skill-card"><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span><h3>Frontend</h3><p>Responsive interfaces and interactive web experiences.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li></ul></article>
+        <article class="skill-card"><span class="skill-symbol" aria-hidden="true">⌘</span><h3>Backend & data</h3><p>Application logic, APIs, and structured data storage.</p><ul class="tags"><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>SQL</li></ul></article>
+        <article class="skill-card"><span class="skill-symbol" aria-hidden="true">⑂</span><h3>Version control</h3><p>Tracking code changes and organizing development work.</p><ul class="tags"><li>Git</li><li>GitHub</li></ul></article>
+      </div>
+    </section>
+    <section class="section projects-section" id="projects"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Built to solve<br>something <em>real.</em></h2></div><p>Two projects exploring the possibilities of full-stack development.</p></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-visual travel-visual" role="img" aria-label="Concept illustration for WanderLust with mountains and an accommodation card">
+            <div class="preview-label">WanderLust <span>PROJECT CONCEPT</span></div><div class="travel-sun"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+            <div class="stay-card"><span>FIND YOUR NEXT GETAWAY</span><strong>A place to<br>feel at home.</strong><div class="stay-line"></div></div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow">ACCOMMODATION PLATFORM</p>
+            <h3>WanderLust</h3>
+            <p>Travellers can browse places to stay and leave reviews. Hosts can create, update, and manage their listings.</p>
+            <ul class="tags"><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>EJS</li><li>Bootstrap</li></ul>
+            <div class="project-actions">
+              <a class="button button-dark" href="https://github.com/Devanshu-174/WanderLust" aria-label="View WanderLust on GitHub">GitHub</a>
+              <a class="button button-outline" href="mailto:devanshukumawat@gmail.com?subject=WanderLust%20demo">Request a demo</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual market-visual" role="img" aria-label="Concept illustration for MandiWatch 2.0 with an agricultural trend chart; illustrative data only">
+            <div class="preview-label">MandiWatch <span>2.0 / CONCEPT</span></div><div class="market-heading"><span>A CLEARER VIEW OF THE MARKET</span><strong>From data<br>to direction.</strong></div>
+            <div class="chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-caption">PRICES · MSP · MARKET TRENDS</div>
+          </div>
+          <div class="project-body">
+            <p class="eyebrow">AGRICULTURAL MARKET ANALYSIS</p>
+            <h3>MandiWatch 2.0</h3>
+            <p>Compare mandi prices with the minimum support price (MSP) for a crop and follow market trends over time.</p>
+            <ul class="tags"><li>React.js</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul>
+            <div class="project-actions">
+              <a class="button button-dark" href="mailto:devanshukumawat@gmail.com?subject=MandiWatch%202.0%20GitHub%20repository">Request GitHub link</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div></section>
+    <section class="contact-section" id="contact"><div class="container contact-grid">
+      <div><p class="eyebrow">CONTACT</p><h2>Let’s <em>connect.</em></h2><p>Have a project, an opportunity, or an interesting problem? I’d be happy to hear from you.</p></div>
+      <div class="contact-card">
+        <h3>Devanshu Kumawat</h3>
+        <p>Computer Engineering Student<br>and Full-Stack Developer</p>
+        <dl class="contact-details">
+          <div><dt>Email</dt><dd><a href="mailto:devanshukumawat@gmail.com">devanshukumawat@gmail.com</a></dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/Devanshu-174">Devanshu-174</a></dd></div>
+        </dl>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="wordmark" href="#home" aria-label="Return to home">dk<span>.</span></a><p>© <span id="year">2026</span> Devanshu Kumawat</p><a href="https://github.com/Devanshu-174">GitHub</a><a href="#home">Back to top</a></div></footer>
+</body>
+</html>
